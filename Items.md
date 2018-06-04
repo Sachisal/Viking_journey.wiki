@@ -1,0 +1,3 @@
+# Aufsammelbare Items
+
+# Questitems
